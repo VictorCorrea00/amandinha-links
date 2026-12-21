@@ -1,0 +1,10 @@
+{
+  "name": "link-in-bio-18",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page estática de links (+18) em português (pt-BR).",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
